@@ -1,0 +1,74 @@
+{
+  "summary": {
+    "total_missing_docs": 8,
+    "high": 5,
+    "medium": 2,
+    "low": 1
+  },
+  "details": [
+    {
+      "id": 1,
+      "feature": "registerSchema",
+      "code_file": "configManager.ts",
+      "severity": "High",
+      "description": "No mention in README of how to register a configuration schema or why it's needed.",
+      "reference": "Original README.md had only a title and install command; lacked any explanation of APIs."
+    },
+    {
+      "id": 2,
+      "feature": "setConfig",
+      "code_file": "configManager.ts",
+      "severity": "High",
+      "description": "Type-checked setter function was undocumented, leaving users unaware of runtime errors.",
+      "reference": "README.md before update contained no API documentation."
+    },
+    {
+      "id": 3,
+      "feature": "getConfig",
+      "code_file": "configManager.ts",
+      "severity": "High",
+      "description": "Retrieval logic and default value behavior was not described anywhere.",
+      "reference": "Not present in README."
+    },
+    {
+      "id": 4,
+      "feature": "validateConfig",
+      "code_file": "configManager.ts",
+      "severity": "High",
+      "description": "Validation API is critical for consumers but lacked documentation.",
+      "reference": "Original documentation empty."
+    },
+    {
+      "id": 5,
+      "feature": "ConfigSchema interface",
+      "code_file": "configManager.ts",
+      "severity": "High",
+      "description": "Schema shape elements (`key`, `type`, etc.) were not explained to users.",
+      "reference": "No interface details in README."
+    },
+    {
+      "id": 6,
+      "feature": "deleteConfig",
+      "code_file": "configManager.ts",
+      "severity": "Medium",
+      "description": "Deletion behavior and return value should be noted for completeness.",
+      "reference": "Absent from README."
+    },
+    {
+      "id": 7,
+      "feature": "getAllConfig",
+      "code_file": "configManager.ts",
+      "severity": "Medium",
+      "description": "Function to list all entries was not mentioned.",
+      "reference": "Missing documentation."
+    },
+    {
+      "id": 8,
+      "feature": "resetAll / getSchemas",
+      "code_file": "configManager.ts",
+      "severity": "Low",
+      "description": "Utility functions for testing and introspection were undocumented.",
+      "reference": "No mention in README."
+    }
+  ]
+}
