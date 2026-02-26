@@ -1,0 +1,34 @@
+{
+  "summary": {
+    "total_missing_docs": 3,
+    "high": 1,
+    "medium": 2,
+    "low": 0
+  },
+  "details": [
+    {
+      "id": 1,
+      "feature": "Public API documentation",
+      "code_file": "configManager.ts",
+      "severity": "High",
+      "description": "The README did not document any of the public APIs exported from configManager.ts, preventing new users from understanding how to use the library.",
+      "reference": "README.md (updated), tests/documentation.test.ts"
+    },
+    {
+      "id": 2,
+      "feature": "Usage examples",
+      "code_file": "README.md",
+      "severity": "Medium",
+      "description": "There was no usage example demonstrating how to register schemas, set and read config values, or validate configuration.",
+      "reference": "README.md (updated)"
+    },
+    {
+      "id": 3,
+      "feature": "Type & interface clarity",
+      "code_file": "configManager.ts",
+      "severity": "Medium",
+      "description": "The README did not explain the exported interfaces (ConfigSchema and ValidationResult) or their fields, making it unclear what values are expected.",
+      "reference": "README.md (updated)"
+    }
+  ]
+}
