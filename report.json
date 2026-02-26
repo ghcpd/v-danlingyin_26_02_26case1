@@ -1,0 +1,90 @@
+{
+  "summary": {
+    "total_missing_docs": 10,
+    "high": 8,
+    "medium": 2,
+    "low": 0
+  },
+  "details": [
+    {
+      "id": 1,
+      "feature": "registerSchema function",
+      "code_file": "configManager.ts",
+      "severity": "High",
+      "description": "Public API function was not documented in README. No usage examples, parameters, or behavior explanation provided.",
+      "reference": "configManager.ts:export function registerSchema (line 15)"
+    },
+    {
+      "id": 2,
+      "feature": "setConfig function",
+      "code_file": "configManager.ts",
+      "severity": "High",
+      "description": "Public API function was not documented in README. Missing parameter descriptions, error handling, and usage examples.",
+      "reference": "configManager.ts:export function setConfig (line 24)"
+    },
+    {
+      "id": 3,
+      "feature": "getConfig function",
+      "code_file": "configManager.ts",
+      "severity": "High",
+      "description": "Public API function was not documented in README. No explanation of return values, default behavior, or usage patterns.",
+      "reference": "configManager.ts:export function getConfig (line 37)"
+    },
+    {
+      "id": 4,
+      "feature": "deleteConfig function",
+      "code_file": "configManager.ts",
+      "severity": "High",
+      "description": "Public API function was not documented in README. Missing information about return value and deletion semantics.",
+      "reference": "configManager.ts:export function deleteConfig (line 46)"
+    },
+    {
+      "id": 5,
+      "feature": "getAllConfig function",
+      "code_file": "configManager.ts",
+      "severity": "High",
+      "description": "Public API function was not documented in README. No explanation of return format or use cases.",
+      "reference": "configManager.ts:export function getAllConfig (line 51)"
+    },
+    {
+      "id": 6,
+      "feature": "validateConfig function",
+      "code_file": "configManager.ts",
+      "severity": "High",
+      "description": "Public API function was not documented in README. Critical for configuration validation but completely undocumented.",
+      "reference": "configManager.ts:export function validateConfig (line 61)"
+    },
+    {
+      "id": 7,
+      "feature": "resetAll function",
+      "code_file": "configManager.ts",
+      "severity": "High",
+      "description": "Public API function was not documented in README. Important for testing/cleanup but had no documentation.",
+      "reference": "configManager.ts:export function resetAll (line 82)"
+    },
+    {
+      "id": 8,
+      "feature": "getSchemas function",
+      "code_file": "configManager.ts",
+      "severity": "High",
+      "description": "Public API function was not documented in README. Missing information about schema inspection capabilities.",
+      "reference": "configManager.ts:export function getSchemas (line 88)"
+    },
+    {
+      "id": 9,
+      "feature": "ConfigSchema interface",
+      "code_file": "configManager.ts",
+      "severity": "Medium",
+      "description": "Public interface was not documented in README. Missing field descriptions, type information, and usage examples.",
+      "reference": "configManager.ts:export interface ConfigSchema (line 3)"
+    },
+    {
+      "id": 10,
+      "feature": "ValidationResult interface",
+      "code_file": "configManager.ts",
+      "severity": "Medium",
+      "description": "Public interface was not documented in README. Missing explanation of valid flag and errors array structure.",
+      "reference": "configManager.ts:export interface ValidationResult (line 8)"
+    }
+  ]
+}
